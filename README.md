@@ -1,30 +1,29 @@
-````markdown
-# GerenteSpringBoot_2B 🍃
+# GerenteSpringBoot_2B
 
-> Projeto desenvolvido para a disciplina de **Programação 2 (2º Bimestre)** no **IFPE** (Campus Jaboatão dos Guararapes).
+Projeto desenvolvido para a disciplina de **Programação 2 (4º Bimestre)** no IFPE.
 
 O objetivo principal deste repositório foi sair do desenvolvimento em console (Java puro) e migrar para uma aplicação Web estruturada, focando inicialmente no cadastro e gestão de Gerentes.
 
 ## 🎯 O que foi feito
 
-Transformamos um sistema simples de terminal numa aplicação Web funcional utilizando **Spring Boot**. O foco não foi criar o sistema mais complexo do mundo, mas sim entender e aplicar na prática os seguintes conceitos:
+Transformamos um sistema simples de terminal numa aplicação Web funcional usando **Spring Boot**. O foco não foi criar o sistema mais complexo, mas sim entender e aplicar na prática:
 
-* **Arquitetura MVC:** Separação clara entre a lógica de negócios (*Model*), as interfaces de usuário (*View*) e o controle de fluxo (*Controller*).
-* **Injeção de Dependência:** Utilização do contêiner do Spring para gerenciar o ciclo de vida dos objetos, evitando instanciação manual.
-* **Persistência Real:** Conexão da aplicação a um banco de dados **MySQL**, abandonando o uso de listas temporárias em memória.
+* **Arquitetura MVC:** Separar a lógica (Model), as telas (View) e o controle de fluxo (Controller).
+* **Injeção de Dependência:** Deixar o Spring gerir os objetos em vez de instanciar tudo manualmente.
+* **Persistência Real:** Conectar a aplicação a um banco MySQL de verdade.
 
-## 🛠️ Tecnologias Utilizadas
+## 🛠️ Tecnologias
 
-* **Linguagem:** Java 21
-* **Framework:** Spring Boot 3 (Spring Web, Thymeleaf, Spring JDBC)
-* **Banco de Dados:** MySQL
-* **Gerenciador de Dependências:** Maven
-* **Frontend:** HTML5 e CSS3 (Interface básica)
+* Java 21
+* Spring Boot 3 (Web, Thymeleaf, JDBC)
+* MySQL
+* Maven
+* HTML/CSS
 
-## 🚀 Como Rodar o Projeto
+## 🚀 Como Rodar
 
 ### 1. Banco de Dados
-Certifique-se de que o MySQL está rodando na sua máquina. Execute o script abaixo no seu cliente MySQL (Workbench, DBeaver, ou terminal) para criar o banco e a tabela necessária:
+Certifique-se de que o MySQL está rodando e crie o banco com este script:
 
 ```sql
 CREATE DATABASE IF NOT EXISTS funcionarios;
@@ -46,41 +45,25 @@ CREATE TABLE IF NOT EXISTS funcionario (
 
 ### 2\. Configuração
 
-Antes de rodar, verifique o arquivo `src/main/resources/application.properties`. Certifique-se de que as chaves `spring.datasource.username` e `spring.datasource.password` correspondem às credenciais do seu MySQL local.
+Verifique se a senha e usuário no arquivo `src/main/resources/application.properties` correspondem ao seu MySQL local.
 
 ### 3\. Execução
 
-Abra o terminal na pasta raiz do projeto e execute o comando de acordo com seu sistema operacional:
+Abra o terminal na pasta do projeto e rode:
 
-**Windows:**
-
-```cmd
-.\mvnw.cmd spring-boot:run
-```
-
-**Linux/Mac:**
-
-```bash
-./mvnw spring-boot:run
-```
+  * **Windows:** `.\mvnw.cmd spring-boot:run`
+  * **Linux/Mac:** `./mvnw spring-boot:run`
 
 ### 4\. Acesso
 
-Após a inicialização, abra o seu navegador e acesse:
-🔗 **[http://localhost:8081/cadastro](https://www.google.com/search?q=http://localhost:8081/cadastro)**
-
------
+Abra o navegador em: [http://localhost:8081/cadastro](https://www.google.com/search?q=http://localhost:8081/cadastro)
 
 ## 👨‍💻 Autores
 
-  * **Juan Vila Nova** - [GitHub](https://www.google.com/search?q=https://github.com/juanvnrojas)
-  * **João Guilherme** - [GitHub](https://www.google.com/search?q=https://github.com/Guilherme-lopes-F)
-  * **Artur Tomé** - [GitHub](https://www.google.com/search?q=https://github.com/ArturTome)
+  * [Juan Vila Nova](https://github.com/juanvnrojas)
+  * [João Guilherme](https://github.com/Guilherme-lopes-F)
+  * [Artur Tomé](https://github.com/ArturTome)
 
 -----
 
-\<p align="center"\>
 Instituto Federal de Pernambuco (IFPE) - Jaboatão dos Guararapes
-\</p\>
-
-```
